@@ -1,0 +1,66 @@
+configuration {
+    modi: "drun,run,clipboard:cliphist list";
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    font: "JetBrainsMono Nerd Font 11";
+    display-drun: "Програми";
+    display-run: "Виконати";
+    drun-display-format: "{icon} {name}";
+}
+
+* {
+    bg: #1a1a1aee;
+    bg-alt: #242424ee;
+    fg: #e0e0e0ff;
+    accent: #61afefff;
+
+    background-color: @bg;
+    text-color: @fg;
+}
+
+window {
+    width: 30%;
+    border-radius: 10px;
+    border: 2px;
+    border-color: @accent;
+}
+
+mainbox {
+    padding: 10px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius: 8px;
+    padding: 10px;
+    children: [prompt, entry];
+}
+
+prompt {
+    text-color: @accent;
+    padding-right: 8px;
+}
+
+entry {
+    placeholder: "Пошук...";
+}
+
+listview {
+    margin-top: 10px;
+    lines: 8;
+    scrollbar: false;
+}
+
+element {
+    padding: 8px;
+    border-radius: 6px;
+}
+
+element selected {
+    background-color: @accent;
+    text-color: #1a1a1a;
+}
+
+element-icon {
+    size: 22px;
+}

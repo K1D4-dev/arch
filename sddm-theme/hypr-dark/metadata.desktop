@@ -1,0 +1,12 @@
+[SddmGreeterTheme]
+Name=Hypr Dark
+Description=Мінімалістична темна тема під колірну схему Hyprland-оточення
+Author=Vladyslav
+Copyright=2026
+License=MIT
+Type=sddm-theme
+Version=1.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=translations
+Font=JetBrainsMono Nerd Font
