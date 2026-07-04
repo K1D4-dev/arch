@@ -22,11 +22,12 @@ sudo pacman -S --needed --noconfirm \
   polkit-kde-agent
 
 echo "==> 2. Графіка (AMD)"
+# mesa-vdpau прибрали з репозиторіїв після mesa 25.3.0 (VDPAU видалили
+# з opensource AMD-драйверів), тому цього пакета більше не існує.
 sudo pacman -S --needed --noconfirm \
   mesa \
   vulkan-radeon \
-  libva-mesa-driver \
-  mesa-vdpau
+  libva-mesa-driver
 
 echo "==> 3. Аудіо (PipeWire)"
 sudo pacman -S --needed --noconfirm \
